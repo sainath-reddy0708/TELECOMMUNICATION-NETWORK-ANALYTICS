@@ -1,0 +1,3 @@
+CREATE DATABASE telecommunication_analytics;
+
+USE telecommunication_analytics;
